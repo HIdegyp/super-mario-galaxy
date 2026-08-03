@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Mario Galaxy</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <canvas id="starfield" aria-hidden="true" role="presentation"></canvas>
+
+    <nav class="floating-nav" aria-label="Navegação principal da página">
+        <ul class="floating-nav__list">
+            <li class="floating-nav__item">
+                <a href="#hero" class="floating-nav__link floating-nav__link--active" data-section="hero">SMG</a>
+            </li>
+            <li class="floating-nav__item" aria-hidden="true" role="presentation">
+                <span class="floating-nav__separator"></span>
+            </li>
+            <li class="floating-nav__item">
+                <a href="#personagens" class="floating-nav__link" data-section="personagens">Personagens</a>
+            </li>
+            <li class="floating-nav__item" aria-hidden="true" role="presentation">
+                <span class="floating-nav__separator"></span>
+            </li>
+            <li class="floating-nav__item">
+                <a href="#trailers" class="floating-nav__link" data-section="trailers">Trailers</a>
+            </li>
+            <li class="floating-nav__item" aria-hidden="true" role="presentation">
+                <span class="floating-nav__separator"></span>
+            </li>
+            <li class="floating-nav__item">
+                <a href="#estreia" class="floating-nav__link" data-section="estreia">Estreia</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main id="conteudo-principal">
+        <section id="hero" class="hero" aria-labelledby="hero-heading">
+            <div class="hero__media-layer" aria-hidden="true">
+                <div class="hero__shooting-stars">
+                    <span class="hero__shooting-star hero__shooting-star--1"></span>
+                    <span class="hero__shooting-star hero__shooting-star--2"></span>
+                    <span class="hero__shooting-star hero__shooting-star--3"></span>
+                    <span class="hero__shooting-star hero__shooting-star--4"></span>
+                </div>
+                <video class="hero__mario" autoplay loop muted playsinline>
+                    <source src="assets/videos/mario-clip-alpha.webm" type="video/webm">
+                    <source src="assets/videos/mario-clip-min.mp4" type="video/mp4">
+                </video>
+                <video class="hero__yoshi" autoplay loop muted playsinline>
+                    <source src="assets/videos/yoshi-video-alpha.webm" type="video/webm">
+                    <source src="assets/videos/yoshi-video-min.mp4" type="video/mp4">
+                </video>
+                <video class="hero__planet" autoplay loop muted playsinline>
+                    <source src="assets/videos/planet-3d-alpha.webm" type="video/webm">
+                    <source src="assets/videos/planet-3d-min.mp4" type="video/mp4">
+                </video>
+                <img class="hero__star hero__star--left" src="assets/images/estrela-min.webp" alt="" aria-hidden="true"
+                    width="72" height="72" decoding="async">
+                <img class="hero__star hero__star--right" src="assets/images/estrela-min.webp" alt="" aria-hidden="true"
+                    width="72" height="72" decoding="async">
+                <img class="hero__star hero__star--center" src="assets/images/estrela-min.webp" alt=""
+                    aria-hidden="true" width="56" height="56" decoding="async">
+            </div>
+
+            <div class="hero__content-layer">
+                <div class="hero__badge">NOS CINEMAS AGORA</div>
+                <h1 id="hero-heading" class="hero__title">
+                    <span class="hero__title-line1">Super Mario</span>
+                    <span class="hero__title-line2">Galaxy: O Filme</span>
+                </h1>
+                <p class="hero__subtitle">UMA AVENTURA ÉPICA PELO COSMOS</p>
+                <button type="button" class="hero__cta">
+                    Assistir Trailer
+                    <span class="hero__cta-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+
+            <div class="hero__scroll-indicator">
+                <span class="hero__scroll-text">ROLE PARA EXPLORAR</span>
+            </div>
+        </section>
+
+        <section id="marquee-personagens" class="marquee-personagens"
+            aria-label="Letreiro: Super Mario Galaxy, nos cinemas, aventura pelo cosmos e personagens">
+            <div class="marquee-personagens__viewport">
+                <div class="marquee-personagens__track">
+                    <div class="marquee-personagens__sequence">
+                        <span class="marquee-personagens__text">Super Mario Galaxy</span>
+                        <span class="marquee-personagens__sep" aria-hidden="true">/</span>
+                        <span class="marquee-personagens__text">Nos cinemas</span>
+                        <span class="marquee-personagens__sep" aria-hidden="true">/</span>
+                        <span class="marquee-personagens__text">Uma aventura pelo cosmos</span>
+                        <span class="marquee-personagens__sep" aria-hidden="true">/</span>
+                        <span class="marquee-personagens__text">Mario</span>
+                        <span class="marquee-personagens__sep" aria-hidden="true">/</span>
+                        <span class="marquee-personagens__text">Luigi</span>
+                        <span class="marquee-personagens__sep" aria-hidden="true">/</span>
+                        <span class="marquee-personagens__text">Rosalina</span>
+                        <span class="marquee-personagens__sep" aria-hidden="true">/</span>
+
+
+                    </div>
+                    <div class="marquee-personagens__sequence" aria-hidden="true">
+                        <span class="marquee-personagens__text">Super Mario Galaxy</span>
+                        <span class="marquee-personagens__sep" aria-hidden="true">/</span>
+                        <span class="marquee-personagens__text">Nos cinemas</span>
+                        <span class="marquee-personagens__sep" aria-hidden="true">/</span>
+                        <span class="marquee-personagens__text">Uma aventura pelo cosmos</span>
+                        <span class="marquee-personagens__sep" aria-hidden="true">/</span>
+                        <span class="marquee-personagens__text">Mario</span>
+                        <span class="marquee-personagens__sep" aria-hidden="true">/</span>
+                        <span class="marquee-personagens__text">Luigi</span>
+                        <span class="marquee-personagens__sep" aria-hidden="true">/</span>
+                        <span class="marquee-personagens__text">Rosalina</span>
+                        <span class="marquee-personagens__sep" aria-hidden="true">/</span>
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="personagens" class="personagens" aria-labelledby="personagens-heading">
+            <div id="personagens-particles" class="personagens__particles" aria-hidden="true"></div>
+
+            <div class="personagens__header">
+                <p class="personagens__eyebrow">CONHEÇA O ELENCO</p>
+                <h2 id="personagens-heading" class="personagens__title">Personagens</h2>
+                <p class="personagens__subtitle">OS HERÓIS E VILÕES DESTA AVENTURA GALÁCTICA</p>
+            </div>
+
+            <div class="personagens__stage">
+                <figure class="personagem personagem--mario">
+                    <img src="assets/images/mario-original.webp" alt="Mario" loading="lazy" width="520" height="620">
+                    <figcaption>Mario</figcaption>
+                </figure>
+                <figure class="personagem personagem--luigi">
+                    <img src="assets/images/luigi.webp" alt="Luigi" loading="lazy" width="440" height="560">
+                    <figcaption>Luigi</figcaption>
+                </figure>
+                <figure class="personagem personagem--peach">
+                    <img src="assets/images/peach.webp" alt="Peach" loading="lazy" width="380" height="500">
+                    <figcaption>Peach</figcaption>
+                </figure>
+                <figure class="personagem personagem--rosalina">
+                    <img src="assets/images/rosalina.webp" alt="Rosalina" loading="lazy" width="400" height="560">
+                    <figcaption>Rosalina</figcaption>
+                </figure>
+                <figure class="personagem personagem--yoshi">
+                    <img src="assets/images/yoshi-perso.webp" alt="Yoshi" loading="lazy" width="620" height="440">
+                    <figcaption>Yoshi</figcaption>
+                </figure>
+                <figure class="personagem personagem--bowser-jr">
+                    <img src="assets/images/bowser-jr.webp" alt="Bowser Jr." loading="lazy" width="420" height="480">
+                    <figcaption>Bowser Jr.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="trailers" class="trailers" aria-labelledby="trailers-heading">
+
+            <header class="trailers__header">
+                <p class="trailers__eyebrow">ASSISTA AGORA</p>
+                <h2 id="trailers-heading" class="trailers__title">Trailers oficiais</h2>
+                <p class="trailers__subtitle">CLIPES DA AVENTURA NO ESPAÇO</p>
+            </header>
+
+            <div class="trailers__carousel" role="region" aria-roledescription="carousel"
+                aria-label="Trailers oficiais">
+                <div class="trailers__track">
+                    <article class="trailers__slide" aria-hidden="false">
+                        <div class="trailers__video-card">
+                            <iframe class="trailers__iframe" src="https://www.youtube.com/embed/HRyy_FdyieU"
+                                title="The Super Mario Bros. Movie | Official Trailer 1" loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </div>
+                    </article>
+
+                    <article class="trailers__slide" aria-hidden="true">
+                        <div class="trailers__video-card">
+                            <iframe class="trailers__iframe" src="[TRAILER_URL_2]"
+                                title="The Super Mario Bros. Movie | Official Trailer 2" loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </div>
+                    </article>
+
+                    <article class="trailers__slide" aria-hidden="true">
+                        <div class="trailers__video-card">
+                            <iframe class="trailers__iframe" src="[TRAILER_URL_3]"
+                                title="The Super Mario Bros. Movie | Official Trailer 3" loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </div>
+                    </article>
+
+                    <article class="trailers__slide" aria-hidden="true">
+                        <div class="trailers__video-card">
+                            <iframe class="trailers__iframe" src="[TRAILER_URL_4]"
+                                title="The Super Mario Bros. Movie | Official Trailer 4" loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </div>
+                    </article>
+
+                    <article class="trailers__slide" aria-hidden="true">
+                        <div class="trailers__video-card">
+                            <iframe class="trailers__iframe" src="[TRAILER_URL_5]"
+                                title="The Super Mario Bros. Movie | Official Trailer 5" loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="trailers__controls">
+                    <button type="button" class="trailers__arrow trailers__arrow--prev"
+                        aria-label="Trailer anterior"></button>
+                    <div class="trailers__dots" role="tablist" aria-label="Selecionar trailer">
+                        <button type="button" class="trailers__dot trailers__dot--active" role="tab"
+                            aria-selected="true" aria-label="Trailer 1"></button>
+                        <button type="button" class="trailers__dot" role="tab" aria-selected="false"
+                            aria-label="Trailer 2"></button>
+                        <button type="button" class="trailers__dot" role="tab" aria-selected="false"
+                            aria-label="Trailer 3"></button>
+                        <button type="button" class="trailers__dot" role="tab" aria-selected="false"
+                            aria-label="Trailer 4"></button>
+                        <button type="button" class="trailers__dot" role="tab" aria-selected="false"
+                            aria-label="Trailer 5"></button>
+                    </div>
+                    <button type="button" class="trailers__arrow trailers__arrow--next"
+                        aria-label="Próximo trailer"></button>
+                </div>
+            </div>
+        </section>
+
+        <section id="estreia" class="estreia" aria-labelledby="estreia-heading">
+            <div class="estreia__bg" aria-hidden="true">
+                <img class="estreia__nebula-bg" src="assets/images/nebulosa-quad.webp" alt="" width="960" height="960"
+                    decoding="async">
+                <div class="estreia__vignette"></div>
+                <img class="estreia__star estreia__star--tl" src="assets/images/estrela-min.webp" alt="" width="56"
+                    height="56" decoding="async">
+                <img class="estreia__star estreia__star--tr" src="assets/images/estrela-min.webp" alt="" width="48"
+                    height="48" decoding="async">
+                <img class="estreia__star estreia__star--bl" src="assets/images/estrela-min.webp" alt="" width="52"
+                    height="52" decoding="async">
+                <img class="estreia__star estreia__star--br" src="assets/images/estrela-min.webp" alt="" width="44"
+                    height="44" decoding="async">
+            </div>
+
+            <div class="estreia__content">
+                <h2 id="estreia-heading" class="estreia__title">
+                    Cada <span class="estreia__title-accent">estrela</span> guarda uma<br>
+                    historia. A sua começa <span class="estreia__title-accent">agora.</span>
+                </h2>
+                <p class="estreia__eyebrow">SUPER MARIO GALAXY: O FILME</p>
+                <div class="estreia__divider" aria-hidden="true"></div>
+                <p class="estreia__countdown-label">ESTREIA NOS CINEMAS EM</p>
+                <div
+                    class="estreia__countdown-card countdown"
+                    data-target-date="2026-12-25T00:00:00-03:00"
+                    aria-label="Contador regressivo para a estreia em 25 de Dezembro de 2026"
+                    aria-live="off"
+                >
+                    <div class="countdown__unit" data-unit="days">
+                        <div class="flip-card">
+                            <div class="flip-card__top"><span class="flip-card__value">00</span></div>
+                            <div class="flip-card__bottom"><span class="flip-card__value">00</span></div>
+                        </div>
+                        <span class="countdown__label">Dias</span>
+                    </div>
+                    <div class="countdown__unit" data-unit="hours">
+                        <div class="flip-card">
+                            <div class="flip-card__top"><span class="flip-card__value">00</span></div>
+                            <div class="flip-card__bottom"><span class="flip-card__value">00</span></div>
+                        </div>
+                        <span class="countdown__label">Horas</span>
+                    </div>
+                    <div class="countdown__unit" data-unit="minutes">
+                        <div class="flip-card">
+                            <div class="flip-card__top"><span class="flip-card__value">00</span></div>
+                            <div class="flip-card__bottom"><span class="flip-card__value">00</span></div>
+                        </div>
+                        <span class="countdown__label">Min</span>
+                    </div>
+                    <div class="countdown__unit" data-unit="seconds">
+                        <div class="flip-card">
+                            <div class="flip-card__top"><span class="flip-card__value">00</span></div>
+                            <div class="flip-card__bottom"><span class="flip-card__value">00</span></div>
+                        </div>
+                        <span class="countdown__label">Seg</span>
+                    </div>
+                </div>
+                <p class="estreia__countdown-date">Dia 25 de Dezembro, 2026</p>
+            </div>
+
+            <footer class="estreia__footer">
+                <p class="estreia__footer-title">Super Mario Galaxy: O Filme</p>
+                <p class="estreia__footer-legal">
+                    Projeto conceitual para fins educacionais. Nintendo, Mario e personagens
+                    relacionados são marcas registradas da Nintendo Co., Ltd.
+                </p>
+            </footer>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
